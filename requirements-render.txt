@@ -1,0 +1,11 @@
+# Direct dependencies imported by the rendering scripts.
+# Starting point for a fresh environment, not a validated lock file.
+numpy
+scipy
+Pillow
+opencv-python
+skia-python
+moderngl
+
+# Optional: work/v3/matte_test.py also imports onnxruntime.
+# Speech-recognition dependencies are recorded in requirements-montage.txt.

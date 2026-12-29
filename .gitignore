@@ -1,0 +1,30 @@
+.tools/
+.venv/
+node_modules/
+venv/
+tmp/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+Исходники/
+Готовые/
+Референсы/
+
+# Publish source code from work/, not footage, models, runtimes or renders.
+work/**
+!work/**/
+!work/**/*.py
+work/py/
+
+# Keep the project presentation and description, not other generated outputs.
+output/**
+!output/pdf/
+!output/pdf/Motion_Design_ИИ_агент_ЧГУ.pdf
+!output/pdf/Описание_проекта_Motion_Design.md
