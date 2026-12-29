@@ -1,0 +1,30 @@
+[
+  {
+    "name": "mooshen-originals.zip",
+    "files": 1,
+    "bytes": 263176668,
+    "source_bytes": 250990006,
+    "sha256": "1276fd9aaf1ef168e105d635f7890e6a37a9950c8641072ec3214d59bb38dce9"
+  },
+  {
+    "name": "mooshen-finished.zip",
+    "files": 14,
+    "bytes": 598315600,
+    "source_bytes": 567540183,
+    "sha256": "85474fa60037a418617fed888d53143e150da3e3cbf2127c0dfa1c3e183c2586"
+  },
+  {
+    "name": "mooshen-references.zip",
+    "files": 3,
+    "bytes": 61802832,
+    "source_bytes": 58700351,
+    "sha256": "8bff833c7975e65f1ce837af10b075365ff69f696d4288a4d3c145d44ca13b9e"
+  },
+  {
+    "name": "mooshen-work-assets.zip",
+    "files": 4486,
+    "bytes": 1590477194,
+    "source_bytes": 1548610162,
+    "sha256": "a163768386f7dcf4a6c5e6976adbc617e80663228ecb05caf6c0730093230bc2"
+  }
+]
